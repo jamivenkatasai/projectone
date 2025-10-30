@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Dom projectt</title>
+</head>
+<body>
+    <p>Youtube Subcribe Button</p>
+    <button 
+    onclick="
+        subscribe()
+    "
+    class="js-bt"
+    >subscribe</button>
+    <p>Amazon shipping claculator</p>
+    <input type="text" placeholder="cost of oder" class="js-input"
+     onkeyup="
+    Calaculateevent(event)
+    
+    "  >
+    <button  onclick="
+    amazonshiping()
+    
+    " 
+   
+    
+    > Calaculate</button>
+    <p class="js-amazoncost"></p>
+    <script>
+        function amazonshiping(){
+                    const inputelement = document.querySelector(".js-input")
+                    let cost=Number(inputelement.value)
+                     
+                    if (cost < 100)
+                    {
+                        cost+=10;
+
+                    }
+                    
+                    document.querySelector(".js-amazoncost").innerHTML=`${cost}/-`
+                    
+        }
+        function Calaculateevent(event)
+        {
+                        if(event.key=== 'Enter')
+                        {
+                            amazonshiping()
+                         }
+        }
+      
+        function subscribe()
+        {
+                const buttonelement = document.querySelector('.js-bt')
+                console.log(buttonelement.innerText)
+
+                if(buttonelement.innerText === 'subscribe')
+                {
+                         buttonelement.innerHTML ='subscribed';
+                }
+
+                else
+                {
+                    buttonelement.innerHTML ='subscribe';
+                }
+
+        }
+    </script>
+    
+</body>
+</html>

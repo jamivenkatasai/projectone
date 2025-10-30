@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom in java sacript</title>
+</head>
+<body>
+    <button>Subscribe</button>
+    <button class="js-button">follow</button>
+    <script>
+        console.log(document.querySelector('button').innerHTML)
+        document.querySelector('button').innerHTML="subscribed"
+       const buttonvalue= document.querySelector('.js-button')
+       console.log(buttonvalue)
+       buttonvalue.innerHTML="followed";
+        // console.log(document.title);
+        // console.log(document.body);
+        // console.log(typeof document.body )
+        // document.body.innerHTML='<button>Sue</button>'
+        // const product={
+        //     name:'shirt',
+        //     price:50,
+        //     rating:{
+        //         stars:4.5,
+        //     },
+        //     fun() {
+        //         console.log('fonction inside object')
+        //     },
+
+        // };
+        //  document.body.innerHTML='hrtyui';
+        //  document.title='college toppers';
+    </script>
+</body>
+</html>

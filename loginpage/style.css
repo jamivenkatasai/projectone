@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Prop+Double+Ink:wght@100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&display=swap');
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+n2{
+    font-size: 24px;
+}
+p{
+    font-size: 16px;
+}
+body{
+    background-color: #EEF2F5;
+   font-family: "Inter", sans-serif; 
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   min-height: 100vh;
+}
+.login-container{
+    width: 50%;    height: 5o0px;
+    background-color: white;
+    padding: 50px 50px 40px 40px;
+    
+}
+.login-options div img{
+    height: 30px;
+
+}
+.login-heading h2{
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+.login-heading p{
+    color: gray;
+    font-size: 13px;
+    margin-bottom: 30px;
+    
+}
+.form-input{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+.form-input input{
+    width: 100%;
+    padding:12px ;
+    font-size: 12px;
+    font-weight: 900;
+    border-radius: 4px;
+    border: 1px solid gray;
+    
+}
+.login-option-container p{
+    font-size: 13px;
+    color: gray;
+    margin-bottom: 30px;
+    
+}
+.login-option-container{
+    margin-bottom: 35px;
+}
+.login-options{
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-direction: row;
+    gap: 30px;
+    
+
+    
+}
+.login-options div{
+    background-color:lightcyan ;
+    padding: 10px 30px;
+}
+.buttonn button{
+    width: 100%;
+    background-color: blue;
+    color: white;
+    border-radius: 4px;
+    padding: 15px 30px;
+    border: none;
+}
+.form-input input:hover{
+    border-color: 10px silid blue;
+}

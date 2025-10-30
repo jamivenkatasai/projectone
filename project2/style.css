@@ -1,0 +1,146 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Prop+Double+Ink:wght@100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&display=swap');
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-size: 16px;
+    font-family: "Inter", sans-serif;
+}
+n2{
+    font-size: 24px;
+}
+p{
+    font-size: 16px;
+}
+
+
+.root-box{
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(127, 214, 127);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.product{
+    width: 600px;
+    height: 600px;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    background-color: white;
+
+
+}
+.left{
+    width: 45%;
+    height: 100%;
+   
+    position: relative;
+   }
+.right{
+    width:55%;
+    height: 100%;
+   
+}
+.left1{
+    width: 270px;
+    height: 400px;
+    background-color: rgb(153, 215, 59);
+    position: absolute;
+    top: 70px;
+    left: -30px;
+    box-shadow: 5px -5px 20px  gray;
+   
+
+}
+.left1 img{
+    width: 250px;
+    position: absolute;
+    top: 70px;
+    left:-35px;
+    
+}
+.right2{
+    margin: 30px;
+}
+.right1 h2{
+    font-size: 25px;
+    font-weight: 800;
+    font-family: "Inter", sans-serif; 
+    color: rgb(87, 83, 83);
+
+}
+.right1{
+    margin: 30px;
+    
+}
+.right1 p{
+    color: rgb(115, 109, 109);
+    font-size: 11px;
+}
+.rs{
+    font-size: 22px;
+    margin-right: 10px;
+}
+.price{
+    font-size: 55px;
+}
+.colors {
+    margin-left: 30px;
+    font-size: 11px;
+}
+.options{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start
+    justify-content : flex-start;
+    gap : 10px;
+    
+}
+.options  div {
+    width: 30px;
+    height: 30px;
+    border-radius: 50px;
+}
+.options{
+    margin-top: 10px ;
+    margin-left: 30px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+
+}
+.blue{
+   
+    
+    background-color: blue;
+}
+.orange{
+   
+    background-color: orange;
+}
+.red{
+    background-color: red;
+}
+.green{
+    background-color: green;
+}
+.right4 ol li {
+    font-size: 10px;
+
+}
+.right4{
+    margin: 35px;
+     display: flex;
+    align-items: flex-start;
+    justify-content: center;
+}
+.right4 p{
+    margin: 30px;
+}
+
+

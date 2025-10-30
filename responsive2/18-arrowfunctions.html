@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Document</title>
+</head>
+<body>
+    <button class="btn">cick</button>
+    <script>
+        const buttonelement= document.querySelector(".btn");
+        console.log(buttonelement)
+        const event1=() =>{
+            console.log('hello')
+        }
+        buttonelement.addEventListener("click",event1);
+        buttonelement.addEventListener('click',()=>{
+            console.log("hello2")
+        });
+         buttonelement.removeEventListener('click',event1)
+    /*
+    function greet(){
+        console.log("hello")
+    }
+    const greet2=(p1,p2) => {
+        return p1+p2
+    }
+    console.log(greet2(1,2))
+    const num=()=> 2+5;
+    console.log(num())
+    const obj={
+        name: "sai",
+        fun:() => {
+            console.log("hello")
+        },
+        method(){
+
+        }
+    }
+    obj.fun()
+    const myarray=[1,2,3,4,5]
+    myarray.forEach((item)=>{
+    console.log(item)
+
+    })*/
+
+    </script>
+    
+</body>
+</html>

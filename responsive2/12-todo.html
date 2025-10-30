@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Document</title>
+</head>
+<body>
+    <p>todo List practice 1</p>
+    <input type="text" placeholder="Todo name" class="js-input">
+    <button class="js-btn" onclick="
+    addtodo()
+    "
+    >Add</button>
+    <script>
+        const todoarray=[]
+        
+        function addtodo()
+        {       
+            const inputelement=document.querySelector(".js-input")
+            const inputvalue=inputelement.value
+            todoarray.push(inputvalue)
+            console.log(todoarray)
+            inputelement.value=''
+        }
+    </script>
+</body>
+</html>

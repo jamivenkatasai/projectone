@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Prop+Double+Ink:wght@100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&display=swap');
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-size: 16px;
+    font-family: "Inter", sans-serif;
+
+}
+body{
+    width: 100%;
+    height: 100vh;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   background-color: black;
+   color: white;
+}
+.shape1{
+    width: 200px;
+    height: 200px;
+    background-color: white;
+    border-radius: 50%;
+    background-image : linear-gradient(90deg,rgba(131, 58, 180, 1) 0%, rgba(220, 37, 70, 1) 21%, rgba(253, 29, 29, 1) 50%, rgba(252, 176, 69, 1) 100%);
+     position: absolute;
+     top: -30px;
+     left: 140px;
+    
+}
+form{
+display: flex;
+width: 350px;
+height: 400px;
+    align-items: start;
+   justify-content: start;
+   flex-direction: column;
+   background-color: rgb(255,255,255,0.1);
+   padding: 50px;
+   gap: 30px;
+   
+}
+.main{
+    position: relative;
+}
+.shape2 {
+    
+    
+width: 200px;
+    height: 200px;
+    background-color: white;
+    border-radius: 50%;
+    background-image : linear-gradient(90deg,rgba(131, 58, 180, 1) 0%, rgba(220, 37, 70, 1) 21%, rgba(253, 29, 29, 1) 50%, rgba(252, 176, 69, 1) 100%);
+     position: absolute;
+     top: 450px;
+     left: 400px;
+
+   
+}
+.shape1{
+    
+    top: -30px;
+}

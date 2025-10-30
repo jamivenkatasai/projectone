@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Objects in detail</title>
+</head>
+<body>
+    <script>
+        const product={
+            name:'shirt',
+            price:50,
+            rating:{
+                stars:4.5,
+            },
+            fun() {
+                console.log('fonction inside object')
+            },
+
+        };
+       const s= JSON.stringify(product)
+        console.log(typeof s) 
+        const jsonsting = JSON.stringify(product)
+        console.log(JSON.parse(jsonsting))
+    </script>
+</body>
+</html>

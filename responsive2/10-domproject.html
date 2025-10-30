@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+</head>
+<body>
+   <button class="head-btn" onclick="
+    display('head')
+    "
+   
+   >Head</button>
+   <button class="tail-btn" onclick="
+   display('tail')"
+   >Tail</button>
+   <p class="dis"></p>
+   <script>
+    function display(value){
+        document.querySelector('.dis').innerHTML=`you chose:${value}`
+        
+    }
+   </script>
+</body>
+    
+</html>
